@@ -2,10 +2,10 @@
 layout: page
 title: Projects
 permalink: /projects/
-description: Research and teaching projects.
-nav: false # set to true when your first project is ready
+description: A collection of computational, research, and teaching projects.
+nav: true # set to true when your first project is ready
 nav_order: 4
-display_categories: [Research, Teaching]
+display_categories: [Machine Learning, Research, Teaching]
 horizontal: false
 ---
 
