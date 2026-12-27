@@ -4,7 +4,7 @@ title: Projects
 permalink: /projects/
 description: A collection of computational, research, and teaching projects.
 nav: true # set to true when your first project is ready
-nav_order: 4
+nav_order: 5
 display_categories: [Machine Learning, Research, Teaching]
 horizontal: false
 ---
